@@ -1,0 +1,23 @@
+Relatório Financeiro
+Descricao;Valor;data_lancamento;Tipo;pgto
+Venda notebook;3000,00;23/09/2025 00:00:00;0;0
+Venda notebook;3000,00;25/09/2025 00:00:00;0;0
+Venda notebook;3000,00;26/09/2025 00:00:00;0;0
+Venda smartphone;1500,00;24/09/2025 00:00:00;0;0
+Venda smartphone;1500,00;24/09/2025 00:00:00;0;0
+Venda smartphone;1500,00;27/09/2025 00:00:00;0;0
+Venda smartphone;2000,00;28/09/2025 00:00:00;0;0
+Venda smartphone;2000,00;25/09/2025 00:00:00;0;0
+Manutenção notebook;500,00;25/09/2025 00:00:00;0;0
+Manutenção notebook;400,00;26/09/2025 00:00:00;0;0
+Manutenção notebook;400,00;29/09/2025 00:00:00;0;0
+Manutenção smartphone;200,00;29/09/2025 00:00:00;0;0
+Manutenção smartphone;200,00;24/09/2025 00:00:00;0;0
+Conta de luz;600,00;01/10/2025 00:00:00;0;1
+Conta de agua;450,00;01/10/2025 00:00:00;0;1
+Conta de aluguel;2000,00;01/10/2025 00:00:00;0;1
+Salario ;3000,00;01/10/2025 00:00:00;0;1
+Salario ;3000,00;01/10/2025 00:00:00;0;1
+Salario ;2000,00;01/10/2025 00:00:00;0;1
+Salario ;2000,00;01/10/2025 00:00:00;0;1
+Salario ;4500,00;01/10/2025 00:00:00;0;1
